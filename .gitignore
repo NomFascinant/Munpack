@@ -1,0 +1,57 @@
+# Rust / Cargo
+/target/
+/src-tauri/target/
+*.pdb
+*.dSYM/
+
+# Tauri generated files
+/src-tauri/gen/
+/.cfr-inspect/
+
+# Frontend / Node.js
+/node_modules/
+/dist/
+/.vite/
+/.cache/
+*.tsbuildinfo
+
+# Package-manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local tools and downloaded artifacts
+/cfr-*.jar
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Test coverage
+/coverage/
+*.profraw
+*.profdata
+
+# Editors
+/.idea/
+/.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+/tmp/
+/temp/
+
+# Cargo.lock and package-lock.json are intentionally versioned.
