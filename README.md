@@ -133,21 +133,21 @@ Requirements:
 * the Windows **VBSCRIPT** feature if an MSI package must be generated.
 
 Build:
-
+```
 rustup default stable-msvc
 npm ci
 npm run tauri build -- --bundles nsis,msi
-
+```
 Output:
-
+```
 src-tauri/target/release/munpack.exe
 src-tauri/target/release/bundle/nsis/
 src-tauri/target/release/bundle/msi/
-
+```
 ### Linux
 
 On Debian or Ubuntu, install the Tauri dependencies:
-
+```
 sudo apt update
 sudo apt install libwebkit2gtk-4.1-dev 
 build-essential 
@@ -158,20 +158,20 @@ libxdo-dev
 libssl-dev 
 libayatana-appindicator3-dev 
 librsvg2-dev
-
+```
 For Fedora, Arch, openSUSE, or Alpine, use the package list corresponding to your distribution in the official Tauri documentation.
 
 Recommended build:
-
+```
 npm ci
 npm run tauri build -- --bundles deb,appimage
-
+```
 Output:
-
+```
 src-tauri/target/release/munpack
 src-tauri/target/release/bundle/deb/
 src-tauri/target/release/bundle/appimage/
-
+```
 An RPM package can be generated separately on a compatible distribution:
 
 npm run tauri build -- --bundles rpm
@@ -180,16 +180,16 @@ npm run tauri build -- --bundles rpm
 
 Building for macOS requires a Mac running macOS 10.15 or newer. For a desktop application, install at least the Xcode Command Line Tools:
 
-xcode-select --install
+`xcode-select --install`
 
 Build:
-
+```
 npm ci
 npm run tauri build -- --bundles app,dmg
-
+```
 Output:
-
+```
 src-tauri/target/release/bundle/macos/Munpack.app
 src-tauri/target/release/bundle/dmg/
-
+```
 Public distribution on macOS normally requires Apple code signing and notarization. Windows packages intended for public distribution should also be signed to avoid security warnings.
